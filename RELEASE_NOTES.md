@@ -1,5 +1,16 @@
 # @mdn/browser-compat-data release notes
 
+## [v6.0.1](https://github.com/mdn/browser-compat-data/releases/tag/v6.0.1)
+
+March 25, 2025
+
+### Statistics
+
+- 2 contributors have changed 2 files with 12 additions and 7 deletions in 1 commit ([`v6.0.0...v6.0.1`](https://github.com/mdn/browser-compat-data/compare/v6.0.0...v6.0.1))
+- 17,065 total features
+- 1,136 total contributors
+- 5,167 total stargazers
+
 ## [v6.0.0](https://github.com/mdn/browser-compat-data/releases/tag/v6.0.0)
 
 March 25, 2025
